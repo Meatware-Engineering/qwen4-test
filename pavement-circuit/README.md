@@ -2,6 +2,13 @@
 
 Аркада про курицу, которая прыгает через дороги, реки и железнодорожные переезды. Для движения используй стрелки или WASD.
 
+## Как играть
+
+- **Скачать для Windows, macOS или Linux.** Выберите ZIP для своей системы в разделе Assets, распакуйте его и запустите приложение. [Готовые сборки Pavement Circuit v0.1.0](https://github.com/Meatware-Engineering/qwen4-test/releases/tag/pavement-circuit-v0.1.0).
+- **Играть онлайн.** Откройте игру в браузере с WebGL 2. [Играть в браузере](https://meatware-engineering.github.io/qwen4-test/pavement-circuit/).
+
+Для готовых сборок устанавливать Godot не нужно.
+
 ## Скриншоты
 
 ![Стартовый экран Pavement Circuit](docs/screenshots/01-title-pavement-circuit.png)
@@ -10,7 +17,7 @@
 
 ![Поезд проходит через переезд](docs/screenshots/03-rail-crossing-train.png)
 
-## Запуск и экспорт
+## Для разработчиков: запуск и сборка из исходников
 
 Установите Godot 4.7.2 stable без .NET и шаблоны экспорта той же версии. Выполните команды из папки `pavement-circuit`.
 
@@ -31,7 +38,9 @@ godot --headless --path . --export-release macOS
 godot --headless --path . --export-release Web
 ```
 
-Готовые сборки, контрольные суммы и результаты проверок находятся в [GitHub Releases](https://github.com/Meatware-Engineering/qwen4-test/releases/tag/pavement-circuit-v0.1.0). Для Web распакуйте весь архив, запустите HTTP-сервер из каталога с `index.html` и откройте локальный адрес в браузере с WebGL 2.
+### Локальный запуск Web-сборки
+
+Для Web распакуйте весь архив, запустите HTTP-сервер из каталога с `index.html` и откройте локальный адрес в браузере с WebGL 2.
 
 ```sh
 python3 -m http.server 8080 --bind 127.0.0.1
